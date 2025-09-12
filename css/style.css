@@ -59,7 +59,7 @@ address {
 /* Menu de navegação */
 .menu {
   display: flex;
-  gap: 1.3rem;
+  gap: 1.1rem;
   list-style: none; /* Remove os marcadores da lista */
 }
 
@@ -67,7 +67,7 @@ address {
   color: var(--texto-claro);
   text-decoration: none;
   font-weight:600;
-  font-size: 1.2rem;
+  font-size: 1rem;
   transition: color 0.3s ease;
 }
 
@@ -79,7 +79,7 @@ address {
 .botao {
   background-color: var(--cor-secundaria);
   color:var(--texto-claro) !important; /* !important para sobrescrever a cor do link */
-  padding: 0.6rem 1.5rem;
+  padding: 0.6rem 1.2rem;
   border-radius: 5px;
   font-weight: 700;
   font-size: 1.2rem;
